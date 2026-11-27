@@ -15,9 +15,9 @@
     <rect x="174" y="14" width="8" height="8" fill="#111111">
       <animate attributeName="opacity" values="1;0.25;1" dur="2.4s" begin="0s" repeatCount="indefinite" />
     </rect>
-    <text x="20" y="48" class="num">239</text>
+    <text x="20" y="48" class="num">241</text>
     <text x="20" y="74" class="lbl">PUBLIC REPOS</text>
-    <text x="20" y="96" class="sub">96 ORIGINAL // 143 FORKS</text>
+    <text x="20" y="96" class="sub">98 ORIGINAL // 143 FORKS</text>
     <animateTransform attributeName="transform" type="translate" values="0 0;-1.5 -1.5;0 0;0 0" keyTimes="0;0.08;0.16;1" dur="6s" begin="0s" repeatCount="indefinite" />
   </g>
 
@@ -27,7 +27,7 @@
     <rect x="382" y="14" width="8" height="8" fill="#111111">
       <animate attributeName="opacity" values="1;0.25;1" dur="2.4s" begin="0.6s" repeatCount="indefinite" />
     </rect>
-    <text x="228" y="48" class="num">85</text>
+    <text x="228" y="48" class="num">86</text>
     <text x="228" y="74" class="lbl">TOTAL STARS</text>
     <text x="228" y="96" class="sub">OWNED REPOSITORIES</text>
     <animateTransform attributeName="transform" type="translate" values="0 0;-1.5 -1.5;0 0;0 0" keyTimes="0;0.08;0.16;1" dur="6s" begin="1.5s" repeatCount="indefinite" />
@@ -39,7 +39,7 @@
     <rect x="174" y="147" width="8" height="8" fill="#111111">
       <animate attributeName="opacity" values="1;0.25;1" dur="2.4s" begin="1.2s" repeatCount="indefinite" />
     </rect>
-    <text x="20" y="181" class="num">16</text>
+    <text x="20" y="181" class="num">17</text>
     <text x="20" y="207" class="lbl">FOLLOWERS</text>
     <text x="20" y="229" class="sub">116 FOLLOWING</text>
     <animateTransform attributeName="transform" type="translate" values="0 0;-1.5 -1.5;0 0;0 0" keyTimes="0;0.08;0.16;1" dur="6s" begin="3s" repeatCount="indefinite" />
@@ -69,29 +69,29 @@
   <rect x="520" y="58" width="0" height="18" fill="#FFD93D" stroke="#000000" stroke-width="2">
     <animate attributeName="width" from="0" to="230" dur="0.8s" begin="0.0s" fill="freeze" />
   </rect>
-  <text x="766" y="72" class="cnt">22</text>
+  <text x="766" y="72" class="cnt">23</text>
   <text x="440" y="110" class="lang">RUST</text>
   <rect x="520" y="96" width="230" height="18" fill="#E5E5E5" stroke="#000000" stroke-width="2" />
   <rect x="520" y="96" width="0" height="18" fill="#FF6B6B" stroke="#000000" stroke-width="2">
-    <animate attributeName="width" from="0" to="125" dur="0.8s" begin="0.1s" fill="freeze" />
+    <animate attributeName="width" from="0" to="120" dur="0.8s" begin="0.1s" fill="freeze" />
   </rect>
   <text x="766" y="110" class="cnt">12</text>
   <text x="440" y="148" class="lang">TYPESCRIP</text>
   <rect x="520" y="134" width="230" height="18" fill="#E5E5E5" stroke="#000000" stroke-width="2" />
   <rect x="520" y="134" width="0" height="18" fill="#4D96FF" stroke="#000000" stroke-width="2">
-    <animate attributeName="width" from="0" to="73" dur="0.8s" begin="0.2s" fill="freeze" />
+    <animate attributeName="width" from="0" to="70" dur="0.8s" begin="0.2s" fill="freeze" />
   </rect>
   <text x="766" y="148" class="cnt">7</text>
-  <text x="440" y="186" class="lang">SHELL</text>
+  <text x="440" y="186" class="lang">C</text>
   <rect x="520" y="172" width="230" height="18" fill="#E5E5E5" stroke="#000000" stroke-width="2" />
   <rect x="520" y="172" width="0" height="18" fill="#6BCB77" stroke="#000000" stroke-width="2">
-    <animate attributeName="width" from="0" to="73" dur="0.8s" begin="0.3s" fill="freeze" />
+    <animate attributeName="width" from="0" to="70" dur="0.8s" begin="0.3s" fill="freeze" />
   </rect>
   <text x="766" y="186" class="cnt">7</text>
-  <text x="440" y="224" class="lang">DART</text>
+  <text x="440" y="224" class="lang">SHELL</text>
   <rect x="520" y="210" width="230" height="18" fill="#E5E5E5" stroke="#000000" stroke-width="2" />
   <rect x="520" y="210" width="0" height="18" fill="#111111" stroke="#000000" stroke-width="2">
-    <animate attributeName="width" from="0" to="73" dur="0.8s" begin="0.4s" fill="freeze" />
+    <animate attributeName="width" from="0" to="70" dur="0.8s" begin="0.4s" fill="freeze" />
   </rect>
   <text x="766" y="224" class="cnt">7</text>
 </svg>
