@@ -39,7 +39,7 @@
     <rect x="174" y="147" width="8" height="8" fill="#111111">
       <animate attributeName="opacity" values="1;0.25;1" dur="2.4s" begin="1.2s" repeatCount="indefinite" />
     </rect>
-    <text x="20" y="181" class="num">19</text>
+    <text x="20" y="181" class="num">18</text>
     <text x="20" y="207" class="lbl">FOLLOWERS</text>
     <text x="20" y="229" class="sub">116 FOLLOWING</text>
     <animateTransform attributeName="transform" type="translate" values="0 0;-1.5 -1.5;0 0;0 0" keyTimes="0;0.08;0.16;1" dur="6s" begin="3s" repeatCount="indefinite" />
@@ -73,22 +73,22 @@
   <text x="440" y="110" class="lang">RUST</text>
   <rect x="520" y="96" width="230" height="18" fill="#E5E5E5" stroke="#000000" stroke-width="2" />
   <rect x="520" y="96" width="0" height="18" fill="#FF6B6B" stroke="#000000" stroke-width="2">
-    <animate attributeName="width" from="0" to="130" dur="0.8s" begin="0.1s" fill="freeze" />
+    <animate attributeName="width" from="0" to="120" dur="0.8s" begin="0.1s" fill="freeze" />
   </rect>
-  <text x="766" y="110" class="cnt">13</text>
-  <text x="440" y="148" class="lang">C</text>
+  <text x="766" y="110" class="cnt">12</text>
+  <text x="440" y="148" class="lang">TYPESCRIP</text>
   <rect x="520" y="134" width="230" height="18" fill="#E5E5E5" stroke="#000000" stroke-width="2" />
   <rect x="520" y="134" width="0" height="18" fill="#4D96FF" stroke="#000000" stroke-width="2">
     <animate attributeName="width" from="0" to="70" dur="0.8s" begin="0.2s" fill="freeze" />
   </rect>
   <text x="766" y="148" class="cnt">7</text>
-  <text x="440" y="186" class="lang">SHELL</text>
+  <text x="440" y="186" class="lang">C</text>
   <rect x="520" y="172" width="230" height="18" fill="#E5E5E5" stroke="#000000" stroke-width="2" />
   <rect x="520" y="172" width="0" height="18" fill="#6BCB77" stroke="#000000" stroke-width="2">
     <animate attributeName="width" from="0" to="70" dur="0.8s" begin="0.3s" fill="freeze" />
   </rect>
   <text x="766" y="186" class="cnt">7</text>
-  <text x="440" y="224" class="lang">DART</text>
+  <text x="440" y="224" class="lang">SHELL</text>
   <rect x="520" y="210" width="230" height="18" fill="#E5E5E5" stroke="#000000" stroke-width="2" />
   <rect x="520" y="210" width="0" height="18" fill="#111111" stroke="#000000" stroke-width="2">
     <animate attributeName="width" from="0" to="70" dur="0.8s" begin="0.4s" fill="freeze" />
