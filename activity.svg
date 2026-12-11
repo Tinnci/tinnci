@@ -39,7 +39,7 @@
     <rect x="174" y="147" width="8" height="8" fill="#111111">
       <animate attributeName="opacity" values="1;0.25;1" dur="2.4s" begin="1.2s" repeatCount="indefinite" />
     </rect>
-    <text x="20" y="181" class="num">19</text>
+    <text x="20" y="181" class="num">20</text>
     <text x="20" y="207" class="lbl">FOLLOWERS</text>
     <text x="20" y="229" class="sub">116 FOLLOWING</text>
     <animateTransform attributeName="transform" type="translate" values="0 0;-1.5 -1.5;0 0;0 0" keyTimes="0;0.08;0.16;1" dur="6s" begin="3s" repeatCount="indefinite" />
